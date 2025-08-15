@@ -1,0 +1,3 @@
+2019/2019.04.23.Operation_ShadowHammer/Operation ShadowHammer.pdf_IP.txt, IP: 23.236.64.0, Line: 3
+
+2020/2020.10.05.MosaicRegressor_Lurking_in_the_Shadows_of_UEFI/2020.10.05_-_MosaicRegressor_Lurking_in_the_Shadows_of_UEFI_Securelist_2020.pdf_IP.txt, IP: 103.39.110.193, Line: 12
