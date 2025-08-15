@@ -1,0 +1,1465 @@
+origin,route,descr,type,ip_addr,src,country,org
+AS55888,36.50.48.0/23,VC,network,36.50.48.0,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,network,36.50.48.0,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,top,36.50.48.1,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,top,36.50.48.1,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,bottom,36.50.49.254,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,bottom,36.50.49.254,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,broadcast,36.50.49.255,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.48.0/23,VC,broadcast,36.50.49.255,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,network,36.50.49.0,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,network,36.50.49.0,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,top,36.50.49.1,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,top,36.50.49.1,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,bottom,36.50.49.254,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,bottom,36.50.49.254,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,broadcast,36.50.49.255,ipinfo,JP,AS55888 Nintatsu Global Telecommunications Corporation
+AS55888,36.50.49.0/24,VC-JP,broadcast,36.50.49.255,ipgeolocation,JP,Nintatsu Global Telecommunications Corporation
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,network,103.98.16.0,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,network,103.98.16.0,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,top,103.98.16.1,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,top,103.98.16.1,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.16.254,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.16.254,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.16.255,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.16.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.16.255,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,network,103.98.17.0,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,network,103.98.17.0,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,top,103.98.17.1,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,top,103.98.17.1,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.17.254,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.17.254,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.17.255,ipinfo,TW,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS135377,103.98.17.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.17.255,ipgeolocation,TW,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,network,103.98.19.192,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,network,103.98.19.192,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,top,103.98.19.192,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,top,103.98.19.192,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,bottom,103.98.19.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,bottom,103.98.19.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.192/26,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,network,103.98.18.0,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,network,103.98.18.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,top,103.98.18.1,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,top,103.98.18.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.18.254,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.18.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.18.255,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.18.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,network,103.98.19.64,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,network,103.98.19.64,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,top,103.98.19.64,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,top,103.98.19.64,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,bottom,103.98.19.127,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,bottom,103.98.19.127,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.127,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.64/26,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.127,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,network,103.98.19.128,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,network,103.98.19.128,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,top,103.98.19.128,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,top,103.98.19.128,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,bottom,103.98.19.191,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,bottom,103.98.19.191,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.191,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.128/26,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.191,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,network,103.98.19.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,network,103.98.19.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,top,103.98.19.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,top,103.98.19.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.19.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,bottom,103.98.19.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,Enjoyvc Cloud Group Limited.,broadcast,103.98.19.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",network,103.139.110.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",network,103.139.110.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",top,103.139.110.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",top,103.139.110.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",bottom,103.139.110.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",bottom,103.139.110.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",broadcast,103.139.110.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.110.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",broadcast,103.139.110.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",network,103.139.111.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",network,103.139.111.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",top,103.139.111.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",top,103.139.111.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",bottom,103.139.111.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",bottom,103.139.111.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",broadcast,103.139.111.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.139.111.0/24,"Nihon Roubashi Ishitsuushin Gijutsu Co., Ltd",broadcast,103.139.111.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.120.0,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.120.0,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.120.1,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.120.1,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.123.254,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.123.254,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.123.255,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/22,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.123.255,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.120.0,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.120.0,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.120.1,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.120.1,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.121.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.121.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.121.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.121.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.120.0,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.120.0,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.120.1,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.120.1,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.120.254,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.120.254,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.120.255,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.120.255,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.121.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.121.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.121.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.121.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.121.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.121.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.121.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.121.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.122.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.122.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.122.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.122.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.123.254,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.123.254,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.123.255,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/23,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.123.255,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.122.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.122.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.122.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.122.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.122.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.122.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.122.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.122.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.123.0,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",network,175.29.123.0,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.123.1,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",top,175.29.123.1,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.123.254,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",bottom,175.29.123.254,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.123.255,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,"FLAT/RM 5, 27/F, RICHMOND COMM BLDG, 109 ARGYLE STREET, MONGKOK, KL, HONGKONG",broadcast,175.29.123.255,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,network,183.90.188.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,network,183.90.188.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,top,183.90.188.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,top,183.90.188.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.188.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.188.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.188.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.188.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,network,183.90.189.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,network,183.90.189.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,top,183.90.189.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,top,183.90.189.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.189.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.189.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.189.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.189.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,network,183.90.190.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,network,183.90.190.0,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,top,183.90.190.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,top,183.90.190.1,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.190.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.190.254,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.190.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.190.255,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,network,183.90.191.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,network,183.90.191.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,top,183.90.191.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,top,183.90.191.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.191.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,bottom,183.90.191.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.191.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,Enjoyvc Cloud Group Limited.,broadcast,183.90.191.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,network,8.23.132.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,network,8.23.132.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,top,8.23.132.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,top,8.23.132.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,bottom,8.23.132.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,bottom,8.23.132.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,broadcast,8.23.132.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,8.23.132.0/24,EnjoyVC-NY,broadcast,8.23.132.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,network,23.184.24.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,network,23.184.24.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,top,23.184.24.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,top,23.184.24.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,bottom,23.184.24.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,bottom,23.184.24.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,broadcast,23.184.24.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.184.24.0/24,EnjoyVC_LA_huaxia,broadcast,23.184.24.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,network,23.236.64.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,network,23.236.64.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,top,23.236.64.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,top,23.236.64.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,bottom,23.236.64.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,bottom,23.236.64.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,broadcast,23.236.64.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,23.236.64.0/24,enjoyvc-huangdu-LA,broadcast,23.236.64.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,network,38.58.103.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,network,38.58.103.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,top,38.58.103.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,top,38.58.103.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,bottom,38.58.103.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,bottom,38.58.103.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,broadcast,38.58.103.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.58.103.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,broadcast,38.58.103.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,network,38.68.51.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,network,38.68.51.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,top,38.68.51.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,top,38.68.51.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,bottom,38.68.51.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,bottom,38.68.51.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,broadcast,38.68.51.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.68.51.0/24,Enjoyvc Cloud Group Limited,broadcast,38.68.51.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,network,38.84.164.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,network,38.84.164.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,top,38.84.164.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,top,38.84.164.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,bottom,38.84.164.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,bottom,38.84.164.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,broadcast,38.84.164.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.164.0/24,Enjoyvc-LA,broadcast,38.84.164.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,network,38.84.166.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,network,38.84.166.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,top,38.84.166.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,top,38.84.166.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,bottom,38.84.166.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,bottom,38.84.166.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,broadcast,38.84.166.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.84.166.0/24,EnjoyVC-LA,broadcast,38.84.166.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,network,38.98.112.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,network,38.98.112.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,top,38.98.112.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,top,38.98.112.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,bottom,38.98.112.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,bottom,38.98.112.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,broadcast,38.98.112.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.98.112.0/24,EnjoyVC-NY,broadcast,38.98.112.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,network,38.114.108.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,network,38.114.108.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,top,38.114.108.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,top,38.114.108.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,bottom,38.114.108.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,bottom,38.114.108.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,broadcast,38.114.108.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.114.108.0/24,Enjoyvc Cloud Group Limited,broadcast,38.114.108.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,network,38.133.188.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,network,38.133.188.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,top,38.133.188.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,top,38.133.188.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,bottom,38.133.188.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,bottom,38.133.188.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,broadcast,38.133.188.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,38.133.188.0/24,Enjoyvc-NY,broadcast,38.133.188.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,network,45.41.10.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,network,45.41.10.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,top,45.41.10.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,top,45.41.10.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,bottom,45.41.10.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,bottom,45.41.10.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,broadcast,45.41.10.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.10.0/24,Enjoyvc Cloud Group Limited,broadcast,45.41.10.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,network,45.41.11.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,network,45.41.11.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,top,45.41.11.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,top,45.41.11.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,bottom,45.41.11.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,bottom,45.41.11.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,broadcast,45.41.11.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.41.11.0/24,Enjoyvc Cloud Group Limited,broadcast,45.41.11.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,network,45.86.234.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,network,45.86.234.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,top,45.86.234.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,top,45.86.234.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,bottom,45.86.235.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,bottom,45.86.235.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,broadcast,45.86.235.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,45.86.234.0/23,EnjoyVC_KR_AnChang,broadcast,45.86.235.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS139076,46.8.176.0/24,EnjoyVC JP,network,46.8.176.0,ipinfo,US,AS16276 OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,network,46.8.176.0,ipgeolocation,US,OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,top,46.8.176.1,ipinfo,US,AS16276 OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,top,46.8.176.1,ipgeolocation,US,OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,bottom,46.8.176.254,ipinfo,US,AS16276 OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,bottom,46.8.176.254,ipgeolocation,US,OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,broadcast,46.8.176.255,ipinfo,US,AS16276 OVH SAS
+AS139076,46.8.176.0/24,EnjoyVC JP,broadcast,46.8.176.255,ipgeolocation,US,OVH SAS
+AS139076,46.8.197.0/24,EnjoyVC JP,network,46.8.197.0,ipinfo,HK,
+AS139076,46.8.197.0/24,EnjoyVC JP,network,46.8.197.0,ipgeolocation,GB,"ChangLian Network Technology Co., Limited"
+AS139076,46.8.197.0/24,EnjoyVC JP,top,46.8.197.1,ipinfo,HK,
+AS139076,46.8.197.0/24,EnjoyVC JP,top,46.8.197.1,ipgeolocation,GB,"ChangLian Network Technology Co., Limited"
+AS139076,46.8.197.0/24,EnjoyVC JP,bottom,46.8.197.254,ipinfo,HK,
+AS139076,46.8.197.0/24,EnjoyVC JP,bottom,46.8.197.254,ipgeolocation,GB,"ChangLian Network Technology Co., Limited"
+AS139076,46.8.197.0/24,EnjoyVC JP,broadcast,46.8.197.255,ipinfo,HK,
+AS139076,46.8.197.0/24,EnjoyVC JP,broadcast,46.8.197.255,ipgeolocation,GB,"ChangLian Network Technology Co., Limited"
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,network,58.137.30.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,network,58.137.30.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,top,58.137.30.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,top,58.137.30.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,bottom,58.137.30.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,bottom,58.137.30.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,broadcast,58.137.30.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,AWN route object for Enjoyvc Cloud Group,broadcast,58.137.30.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,61.38.17.0/24,Enjoyvc-KR,network,61.38.17.0,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,network,61.38.17.0,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,top,61.38.17.1,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,top,61.38.17.1,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,bottom,61.38.17.254,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,bottom,61.38.17.254,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,broadcast,61.38.17.255,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.38.17.0/24,Enjoyvc-KR,broadcast,61.38.17.255,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.110.11.0/24,EnjoyVC_KR,network,61.110.11.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,network,61.110.11.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,top,61.110.11.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,top,61.110.11.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,bottom,61.110.11.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,bottom,61.110.11.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,broadcast,61.110.11.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,61.110.11.0/24,EnjoyVC_KR,broadcast,61.110.11.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,61.111.245.0/24,Enjoyvc-KR,network,61.111.245.0,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,network,61.111.245.0,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,top,61.111.245.1,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,top,61.111.245.1,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,bottom,61.111.245.254,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,bottom,61.111.245.254,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,broadcast,61.111.245.255,ipinfo,KR,AS138195 MOACK.Co.LTD
+AS136897,61.111.245.0/24,Enjoyvc-KR,broadcast,61.111.245.255,ipgeolocation,KR,MOACK.Co.LTD
+AS136897,93.93.240.0/24,EnjoyVC,network,93.93.240.0,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,93.93.240.0/24,EnjoyVC,network,93.93.240.0,ipgeolocation,HK,DingFeng XinHui(HongKong) Technology Limited
+AS136897,93.93.240.0/24,EnjoyVC,top,93.93.240.1,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,93.93.240.0/24,EnjoyVC,top,93.93.240.1,ipgeolocation,HK,DingFeng XinHui(HongKong) Technology Limited
+AS136897,93.93.240.0/24,EnjoyVC,bottom,93.93.240.254,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,93.93.240.0/24,EnjoyVC,bottom,93.93.240.254,ipgeolocation,HK,DingFeng XinHui(HongKong) Technology Limited
+AS136897,93.93.240.0/24,EnjoyVC,broadcast,93.93.240.255,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,93.93.240.0/24,EnjoyVC,broadcast,93.93.240.255,ipgeolocation,HK,DingFeng XinHui(HongKong) Technology Limited
+AS136897,93.93.241.0/24,EnjoyVC,network,93.93.241.0,ipinfo,HK,AS62325 HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,network,93.93.241.0,ipgeolocation,HK,HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,top,93.93.241.1,ipinfo,HK,AS62325 HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,top,93.93.241.1,ipgeolocation,HK,HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,bottom,93.93.241.254,ipinfo,HK,AS62325 HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,bottom,93.93.241.254,ipgeolocation,HK,HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,broadcast,93.93.241.255,ipinfo,HK,AS62325 HUNGTAK International Network Limited
+AS136897,93.93.241.0/24,EnjoyVC,broadcast,93.93.241.255,ipgeolocation,HK,HUNGTAK International Network Limited
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,network,103.39.110.0,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,network,103.39.110.0,ipgeolocation,HK,Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,top,103.39.110.1,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,top,103.39.110.1,ipgeolocation,HK,Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,bottom,103.39.110.254,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,bottom,103.39.110.254,ipgeolocation,HK,Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,broadcast,103.39.110.255,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Enjoyvc Cloud Group Limited,broadcast,103.39.110.255,ipgeolocation,HK,Zenlayer Inc
+AS131950,103.57.48.0/22,EnjoyVC_JP,network,103.57.48.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.48.0/22,EnjoyVC_JP,network,103.57.48.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.57.48.0/22,EnjoyVC_JP,top,103.57.48.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.48.0/22,EnjoyVC_JP,top,103.57.48.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.57.48.0/22,EnjoyVC_JP,bottom,103.57.51.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.48.0/22,EnjoyVC_JP,bottom,103.57.51.254,ipgeolocation,JP,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS131950,103.57.48.0/22,EnjoyVC_JP,broadcast,103.57.51.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.48.0/22,EnjoyVC_JP,broadcast,103.57.51.255,ipgeolocation,JP,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS131950,103.57.51.0/24,EnjoyVC-JP,network,103.57.51.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.51.0/24,EnjoyVC-JP,network,103.57.51.0,ipgeolocation,JP,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS131950,103.57.51.0/24,EnjoyVC-JP,top,103.57.51.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.51.0/24,EnjoyVC-JP,top,103.57.51.1,ipgeolocation,JP,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS131950,103.57.51.0/24,EnjoyVC-JP,bottom,103.57.51.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.51.0/24,EnjoyVC-JP,bottom,103.57.51.254,ipgeolocation,JP,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS131950,103.57.51.0/24,EnjoyVC-JP,broadcast,103.57.51.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.57.51.0/24,EnjoyVC-JP,broadcast,103.57.51.255,ipgeolocation,JP,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,network,103.59.49.0,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,network,103.59.49.0,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,top,103.59.49.1,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,top,103.59.49.1,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,bottom,103.59.49.254,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,bottom,103.59.49.254,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,broadcast,103.59.49.255,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,enjoyvc-adc-HK,broadcast,103.59.49.255,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,network,103.59.51.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,network,103.59.51.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,top,103.59.51.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,top,103.59.51.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,bottom,103.59.51.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,bottom,103.59.51.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,broadcast,103.59.51.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,enjoyvc-adc-HK,broadcast,103.59.51.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.95.44.0/24,EnjoyVC_HK,network,103.95.44.0,ipinfo,TW,
+AS136897,103.95.44.0/24,EnjoyVC_HK,network,103.95.44.0,ipgeolocation,TW,Chen Xiang International Co.
+AS136897,103.95.44.0/24,EnjoyVC_HK,top,103.95.44.1,ipinfo,TW,
+AS136897,103.95.44.0/24,EnjoyVC_HK,top,103.95.44.1,ipgeolocation,TW,Chen Xiang International Co.
+AS136897,103.95.44.0/24,EnjoyVC_HK,bottom,103.95.44.254,ipinfo,TW,
+AS136897,103.95.44.0/24,EnjoyVC_HK,bottom,103.95.44.254,ipgeolocation,TW,Chen Xiang International Co.
+AS136897,103.95.44.0/24,EnjoyVC_HK,broadcast,103.95.44.255,ipinfo,TW,
+AS136897,103.95.44.0/24,EnjoyVC_HK,broadcast,103.95.44.255,ipgeolocation,TW,Chen Xiang International Co.
+AS136897,103.97.32.0/22,EnjoyVC-HK,network,103.97.32.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/22,EnjoyVC-HK,network,103.97.32.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/22,EnjoyVC-HK,top,103.97.32.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/22,EnjoyVC-HK,top,103.97.32.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/22,EnjoyVC-HK,bottom,103.97.35.254,ipinfo,HK,AS5065 Bunny Communications
+AS136897,103.97.32.0/22,EnjoyVC-HK,bottom,103.97.35.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/22,EnjoyVC-HK,broadcast,103.97.35.255,ipinfo,HK,AS5065 Bunny Communications
+AS136897,103.97.32.0/22,EnjoyVC-HK,broadcast,103.97.35.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,network,103.97.32.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,network,103.97.32.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,top,103.97.32.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,top,103.97.32.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,bottom,103.97.32.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,bottom,103.97.32.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,broadcast,103.97.32.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,EnjoyVC-HK,broadcast,103.97.32.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,network,103.97.33.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,network,103.97.33.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,top,103.97.33.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,top,103.97.33.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,bottom,103.97.33.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,bottom,103.97.33.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,broadcast,103.97.33.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,EnjoyVC-HK,broadcast,103.97.33.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,network,103.98.18.0,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,network,103.98.18.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,top,103.98.18.1,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,top,103.98.18.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,bottom,103.98.18.254,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,bottom,103.98.18.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,broadcast,103.98.18.255,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.18.0/24,enjoyvc-cn2,broadcast,103.98.18.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,network,103.98.19.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,network,103.98.19.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,top,103.98.19.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,top,103.98.19.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,bottom,103.98.19.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,bottom,103.98.19.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,broadcast,103.98.19.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.98.19.0/24,enjoyvc-ntt,broadcast,103.98.19.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.99.23.0/24,enjoyvc-TDXY,network,103.99.23.0,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,network,103.99.23.0,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,top,103.99.23.1,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,top,103.99.23.1,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,bottom,103.99.23.254,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,bottom,103.99.23.254,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,broadcast,103.99.23.255,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.99.23.0/24,enjoyvc-TDXY,broadcast,103.99.23.255,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.104.168.0/24,enjoyvc,network,103.104.168.0,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,network,103.104.168.0,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,top,103.104.168.1,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,top,103.104.168.1,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,bottom,103.104.168.254,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,bottom,103.104.168.254,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,broadcast,103.104.168.255,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.168.0/24,enjoyvc,broadcast,103.104.168.255,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,network,103.104.169.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,network,103.104.169.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,top,103.104.169.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,top,103.104.169.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,bottom,103.104.169.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,bottom,103.104.169.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,broadcast,103.104.169.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.169.0/24,Enjoyvc Cloud Group Limited,broadcast,103.104.169.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,network,103.104.170.0,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,network,103.104.170.0,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,top,103.104.170.1,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,top,103.104.170.1,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,bottom,103.104.170.254,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,bottom,103.104.170.254,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,broadcast,103.104.170.255,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.170.0/24,Enjoyvc Cloud Group Limited,broadcast,103.104.170.255,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,network,103.104.171.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,network,103.104.171.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,top,103.104.171.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,top,103.104.171.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,bottom,103.104.171.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,bottom,103.104.171.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,broadcast,103.104.171.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.104.171.0/24,Enjoyvc Cloud Group Limited,broadcast,103.104.171.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.107.110.0/24,enjoyvc-SH,network,103.107.110.0,ipinfo,CN,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.107.110.0/24,enjoyvc-SH,network,103.107.110.0,ipgeolocation,CN,Cloudie Limited
+AS136897,103.107.110.0/24,enjoyvc-SH,top,103.107.110.1,ipinfo,CN,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.107.110.0/24,enjoyvc-SH,top,103.107.110.1,ipgeolocation,CN,Cloudie Limited
+AS136897,103.107.110.0/24,enjoyvc-SH,bottom,103.107.110.254,ipinfo,CN,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.107.110.0/24,enjoyvc-SH,bottom,103.107.110.254,ipgeolocation,CN,Cloudie Limited
+AS136897,103.107.110.0/24,enjoyvc-SH,broadcast,103.107.110.255,ipinfo,CN,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.107.110.0/24,enjoyvc-SH,broadcast,103.107.110.255,ipgeolocation,CN,Cloudie Limited
+AS136897,103.108.3.0/24,enjoyvc-TDXY,network,103.108.3.0,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,network,103.108.3.0,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,top,103.108.3.1,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,top,103.108.3.1,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,bottom,103.108.3.254,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,bottom,103.108.3.254,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,broadcast,103.108.3.255,ipinfo,HK,AS132304 MIND CLOUD (HK)LIMITED
+AS136897,103.108.3.0/24,enjoyvc-TDXY,broadcast,103.108.3.255,ipgeolocation,HK,MIND CLOUD (HK)LIMITED
+AS136897,103.126.209.0/24,enjoyvc-huangdu,network,103.126.209.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,network,103.126.209.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,top,103.126.209.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,top,103.126.209.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,bottom,103.126.209.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,bottom,103.126.209.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,broadcast,103.126.209.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.126.209.0/24,enjoyvc-huangdu,broadcast,103.126.209.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,network,103.140.240.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,network,103.140.240.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,top,103.140.240.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,top,103.140.240.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,bottom,103.140.241.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,bottom,103.140.241.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,broadcast,103.140.241.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/23,Enjoyvc-JPNIC,broadcast,103.140.241.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,network,103.140.240.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,network,103.140.240.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,top,103.140.240.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,top,103.140.240.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,bottom,103.140.240.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,bottom,103.140.240.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,broadcast,103.140.240.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.240.0/24,Enjoyvc-JPNIC,broadcast,103.140.240.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,network,103.140.241.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,network,103.140.241.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,top,103.140.241.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,top,103.140.241.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,bottom,103.140.241.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,bottom,103.140.241.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,broadcast,103.140.241.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,103.140.241.0/24,Enjoyvc-JPNIC,broadcast,103.140.241.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,network,103.140.241.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,network,103.140.241.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,top,103.140.241.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,top,103.140.241.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,bottom,103.140.241.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,bottom,103.140.241.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,broadcast,103.140.241.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS136897,103.140.241.0/24,Enjoyvc--JPNIC for HK,broadcast,103.140.241.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,network,103.146.78.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,network,103.146.78.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,top,103.146.78.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,top,103.146.78.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,bottom,103.146.78.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,bottom,103.146.78.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,broadcast,103.146.78.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,EnjoyVC JP,broadcast,103.146.78.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),network,103.159.190.0,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),network,103.159.190.0,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),top,103.159.190.1,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),top,103.159.190.1,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),bottom,103.159.191.254,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),bottom,103.159.191.254,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),broadcast,103.159.191.255,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,EnjoyVC-HK(tiantin),broadcast,103.159.191.255,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.198.240.0/22,Enjoyvc,network,103.198.240.0,ipinfo,CN,
+AS136897,103.198.240.0/22,Enjoyvc,network,103.198.240.0,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.240.0/22,Enjoyvc,top,103.198.240.1,ipinfo,CN,
+AS136897,103.198.240.0/22,Enjoyvc,top,103.198.240.1,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.240.0/22,Enjoyvc,bottom,103.198.243.254,ipinfo,CN,
+AS136897,103.198.240.0/22,Enjoyvc,bottom,103.198.243.254,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.240.0/22,Enjoyvc,broadcast,103.198.243.255,ipinfo,CN,
+AS136897,103.198.240.0/22,Enjoyvc,broadcast,103.198.243.255,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,network,103.205.123.0,ipinfo,HK,"AS132203 Tencent Building, Kejizhongyi Avenue"
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,network,103.205.123.0,ipgeolocation,HK,EnjoyVC Japan Corporation
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,top,103.205.123.1,ipinfo,HK,"AS132203 Tencent Building, Kejizhongyi Avenue"
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,top,103.205.123.1,ipgeolocation,HK,EnjoyVC Japan Corporation
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,bottom,103.205.123.254,ipinfo,HK,"AS132203 Tencent Building, Kejizhongyi Avenue"
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,bottom,103.205.123.254,ipgeolocation,HK,EnjoyVC Japan Corporation
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,broadcast,103.205.123.255,ipinfo,HK,"AS132203 Tencent Building, Kejizhongyi Avenue"
+AS139076,103.205.123.0/24,EnjoyVC_huangdu_JP,broadcast,103.205.123.255,ipgeolocation,HK,EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,network,103.221.48.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,network,103.221.48.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,top,103.221.48.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,top,103.221.48.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,bottom,103.221.48.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,bottom,103.221.48.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,broadcast,103.221.48.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.221.48.0/24,enjoyvc-jp,broadcast,103.221.48.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",network,103.228.229.0,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",network,103.228.229.0,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",top,103.228.229.1,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",top,103.228.229.1,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",bottom,103.228.229.254,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",bottom,103.228.229.254,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",broadcast,103.228.229.255,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.229.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",broadcast,103.228.229.255,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",network,103.228.230.0,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",network,103.228.230.0,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",top,103.228.230.1,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",top,103.228.230.1,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",bottom,103.228.230.254,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",bottom,103.228.230.254,ipgeolocation,CN,CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",broadcast,103.228.230.255,ipinfo,CN,AS58466 CHINANET Guangdong province network
+AS58466,103.228.230.0/24,"GUANGZHOU ENJOYVC COMMUNICATION TECHNOLOGY CO., LTD.     -GZIDC static unicast",broadcast,103.228.230.255,ipgeolocation,CN,CHINANET Guangdong province network
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,network,111.235.76.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,network,111.235.76.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,top,111.235.76.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,top,111.235.76.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,bottom,111.235.79.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,bottom,111.235.79.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,broadcast,111.235.79.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,111.235.76.0/22,EnjoyVC_JP_SelfRoute,broadcast,111.235.79.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,network,112.75.0.0,ipinfo,JP,
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,network,112.75.0.0,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,top,112.75.0.1,ipinfo,JP,
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,top,112.75.0.1,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,bottom,112.75.63.254,ipinfo,JP,
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,bottom,112.75.63.254,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,broadcast,112.75.63.255,ipinfo,JP,
+AS139076,112.75.0.0/18,EnjoyVC_huangdu_JP,broadcast,112.75.63.255,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,network,112.75.192.0,ipinfo,JP,
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,network,112.75.192.0,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,top,112.75.192.1,ipinfo,JP,
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,top,112.75.192.1,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,bottom,112.75.195.254,ipinfo,JP,
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,bottom,112.75.195.254,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,broadcast,112.75.195.255,ipinfo,JP,
+AS139076,112.75.192.0/22,EnjoyVC_huangdu_JP,broadcast,112.75.195.255,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.64.0,ipinfo,CN,
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.64.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.64.1,ipinfo,CN,
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.64.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.71.254,ipinfo,CN,
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.71.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.71.255,ipinfo,CN,
+AS139076,113.31.64.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.71.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.72.0,ipinfo,CN,
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.72.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.72.1,ipinfo,CN,
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.72.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.79.254,ipinfo,CN,
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.79.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.79.255,ipinfo,CN,
+AS139076,113.31.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.79.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.128.0,ipinfo,CN,
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.128.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.128.1,ipinfo,CN,
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.128.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.135.254,ipinfo,CN,
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.135.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.135.255,ipinfo,CN,
+AS139076,113.31.128.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.135.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.136.0,ipinfo,CN,
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,113.31.136.0,ipgeolocation,CN,k23.cn
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.136.1,ipinfo,CN,
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,113.31.136.1,ipgeolocation,CN,k23.cn
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.143.254,ipinfo,CN,
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,113.31.143.254,ipgeolocation,CN,k23.cn
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.143.255,ipinfo,CN,
+AS139076,113.31.136.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,113.31.143.255,ipgeolocation,CN,k23.cn
+AS136897,116.204.232.0/24,Enjoyvc,network,116.204.232.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,network,116.204.232.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,top,116.204.232.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,top,116.204.232.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,bottom,116.204.232.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,bottom,116.204.232.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,broadcast,116.204.232.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,Enjoyvc,broadcast,116.204.232.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,network,116.204.233.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,network,116.204.233.0,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,top,116.204.233.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,top,116.204.233.1,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,bottom,116.204.233.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,bottom,116.204.233.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,broadcast,116.204.233.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,Enjoyvc,broadcast,116.204.233.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,network,116.204.234.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,network,116.204.234.0,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,top,116.204.234.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,top,116.204.234.1,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,bottom,116.204.234.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,bottom,116.204.234.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,broadcast,116.204.234.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,EnjoyVC_NY,broadcast,116.204.234.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS139076,116.204.235.0/24,EnjoyVC,network,116.204.235.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,network,116.204.235.0,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,top,116.204.235.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,top,116.204.235.1,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,bottom,116.204.235.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,bottom,116.204.235.254,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,broadcast,116.204.235.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,EnjoyVC,broadcast,116.204.235.255,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,118.184.88.0/24,EnjoyVC JP,network,118.184.88.0,ipinfo,JP,"AS137443 ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,network,118.184.88.0,ipgeolocation,JP,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,top,118.184.88.1,ipinfo,JP,"AS137443 ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,top,118.184.88.1,ipgeolocation,JP,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,bottom,118.184.88.254,ipinfo,JP,"AS137443 ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,bottom,118.184.88.254,ipgeolocation,JP,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,broadcast,118.184.88.255,ipinfo,JP,"AS137443 ChangLian Network Technology Co., Limited"
+AS139076,118.184.88.0/24,EnjoyVC JP,broadcast,118.184.88.255,ipgeolocation,JP,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.89.0/24,EnjoyVC JP,network,118.184.89.0,ipinfo,CN,
+AS139076,118.184.89.0/24,EnjoyVC JP,network,118.184.89.0,ipgeolocation,CN,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.89.0/24,EnjoyVC JP,top,118.184.89.1,ipinfo,CN,
+AS139076,118.184.89.0/24,EnjoyVC JP,top,118.184.89.1,ipgeolocation,CN,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.89.0/24,EnjoyVC JP,bottom,118.184.89.254,ipinfo,CN,
+AS139076,118.184.89.0/24,EnjoyVC JP,bottom,118.184.89.254,ipgeolocation,CN,"ChangLian Network Technology Co., Limited"
+AS139076,118.184.89.0/24,EnjoyVC JP,broadcast,118.184.89.255,ipinfo,CN,
+AS139076,118.184.89.0/24,EnjoyVC JP,broadcast,118.184.89.255,ipgeolocation,CN,"ChangLian Network Technology Co., Limited"
+AS136897,121.0.127.0/24,EnjoyVC_KR,network,121.0.127.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,network,121.0.127.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,top,121.0.127.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,top,121.0.127.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,bottom,121.0.127.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,bottom,121.0.127.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,broadcast,121.0.127.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,121.0.127.0/24,EnjoyVC_KR,broadcast,121.0.127.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,122.10.100.0/23,enjoyvc-SH,network,122.10.100.0,ipinfo,HK,AS149430 TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
+AS136897,122.10.100.0/23,enjoyvc-SH,network,122.10.100.0,ipgeolocation,HK,TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
+AS136897,122.10.100.0/23,enjoyvc-SH,top,122.10.100.1,ipinfo,HK,AS149430 TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
+AS136897,122.10.100.0/23,enjoyvc-SH,top,122.10.100.1,ipgeolocation,HK,TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
+AS136897,122.10.100.0/23,enjoyvc-SH,bottom,122.10.101.254,ipinfo,HK,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,122.10.100.0/23,enjoyvc-SH,bottom,122.10.101.254,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,122.10.100.0/23,enjoyvc-SH,broadcast,122.10.101.255,ipinfo,HK,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,122.10.100.0/23,enjoyvc-SH,broadcast,122.10.101.255,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,122.10.103.0/24,enjoyvc-HK,network,122.10.103.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,network,122.10.103.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,top,122.10.103.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,top,122.10.103.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,bottom,122.10.103.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,bottom,122.10.103.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,broadcast,122.10.103.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,enjoyvc-HK,broadcast,122.10.103.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,network,122.10.125.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,network,122.10.125.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,top,122.10.125.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,top,122.10.125.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,bottom,122.10.125.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,bottom,122.10.125.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,broadcast,122.10.125.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,enjoyvc-HK,broadcast,122.10.125.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,network,122.10.126.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,network,122.10.126.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,top,122.10.126.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,top,122.10.126.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,bottom,122.10.126.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,bottom,122.10.126.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,broadcast,122.10.126.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,enjoyvc-HK,broadcast,122.10.126.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,network,124.66.216.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,network,124.66.216.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,top,124.66.216.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,top,124.66.216.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,bottom,124.66.216.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,bottom,124.66.216.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,broadcast,124.66.216.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,124.66.216.0/24,EnjoyVC_KR,broadcast,124.66.216.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS131950,133.88.75.0/24,EnjoyVC_JP,network,133.88.75.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,network,133.88.75.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,top,133.88.75.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,top,133.88.75.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,bottom,133.88.75.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,bottom,133.88.75.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,broadcast,133.88.75.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.75.0/24,EnjoyVC_JP,broadcast,133.88.75.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,network,133.88.76.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,network,133.88.76.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,top,133.88.76.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,top,133.88.76.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,bottom,133.88.76.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,bottom,133.88.76.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,broadcast,133.88.76.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.76.0/24,EnjoyVC_JP,broadcast,133.88.76.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,network,133.88.77.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,network,133.88.77.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,top,133.88.77.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,top,133.88.77.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,bottom,133.88.77.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,bottom,133.88.77.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,broadcast,133.88.77.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.77.0/24,EnjoyVC_JP,broadcast,133.88.77.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,network,133.88.78.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,network,133.88.78.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,top,133.88.78.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,top,133.88.78.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,bottom,133.88.78.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,bottom,133.88.78.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,broadcast,133.88.78.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,133.88.78.0/24,EnjoyVC_JP,broadcast,133.88.78.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),network,149.13.56.0,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),network,149.13.56.0,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),top,149.13.56.1,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),top,149.13.56.1,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),bottom,149.13.56.254,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),bottom,149.13.56.254,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),broadcast,149.13.56.255,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,149.13.56.0/24,Enjoyvc-Cogent(FR),broadcast,149.13.56.255,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,149.127.208.0/24,enjoyvc-huangzong,network,149.127.208.0,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,network,149.127.208.0,ipgeolocation,US,Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,top,149.127.208.1,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,top,149.127.208.1,ipgeolocation,US,Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,bottom,149.127.208.254,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,bottom,149.127.208.254,ipgeolocation,US,Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,broadcast,149.127.208.255,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.208.0/24,enjoyvc-huangzong,broadcast,149.127.208.255,ipgeolocation,US,Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,network,149.127.209.0,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,network,149.127.209.0,ipgeolocation,US,Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,top,149.127.209.1,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,top,149.127.209.1,ipgeolocation,US,Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,bottom,149.127.209.254,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,bottom,149.127.209.254,ipgeolocation,US,Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,broadcast,149.127.209.255,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.209.0/24,enjoyvc-huangzong,broadcast,149.127.209.255,ipgeolocation,US,Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,network,149.127.210.0,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,network,149.127.210.0,ipgeolocation,US,Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,top,149.127.210.1,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,top,149.127.210.1,ipgeolocation,US,Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,bottom,149.127.210.254,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,bottom,149.127.210.254,ipgeolocation,US,Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,broadcast,149.127.210.255,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.210.0/24,enjoyvc-huangzong,broadcast,149.127.210.255,ipgeolocation,US,Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,network,149.127.211.0,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,network,149.127.211.0,ipgeolocation,US,Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,top,149.127.211.1,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,top,149.127.211.1,ipgeolocation,US,Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,bottom,149.127.211.254,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,bottom,149.127.211.254,ipgeolocation,US,Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,broadcast,149.127.211.255,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.211.0/24,enjoyvc-huangzong,broadcast,149.127.211.255,ipgeolocation,US,Cogent Communications
+AS136897,154.18.180.0/24,EnjoyVC,network,154.18.180.0,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,network,154.18.180.0,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,top,154.18.180.1,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,top,154.18.180.1,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,bottom,154.18.180.254,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,bottom,154.18.180.254,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,broadcast,154.18.180.255,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.180.0/24,EnjoyVC,broadcast,154.18.180.255,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,network,154.18.212.0,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,network,154.18.212.0,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,top,154.18.212.1,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,top,154.18.212.1,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,bottom,154.18.212.254,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,bottom,154.18.212.254,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,broadcast,154.18.212.255,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.212.0/24,EnjoyVC,broadcast,154.18.212.255,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),network,154.18.238.0,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),network,154.18.238.0,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),top,154.18.238.1,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),top,154.18.238.1,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),bottom,154.18.238.254,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),bottom,154.18.238.254,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),broadcast,154.18.238.255,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.18.238.0/24,Enjoyvc-Cogent(SG),broadcast,154.18.238.255,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,network,154.58.136.0,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,network,154.58.136.0,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,top,154.58.136.1,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,top,154.58.136.1,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,bottom,154.58.136.254,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,bottom,154.58.136.254,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,broadcast,154.58.136.255,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.58.136.0/24,Route Registered for Cogent Communications Customer Enjoyvc Cloud Group Limited,broadcast,154.58.136.255,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,network,154.86.156.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,network,154.86.156.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,top,154.86.156.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,top,154.86.156.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,bottom,154.86.156.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,bottom,154.86.156.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,broadcast,154.86.156.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.156.0/24,Enjoyvc HK,broadcast,154.86.156.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,network,154.86.157.0,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,network,154.86.157.0,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,top,154.86.157.1,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,top,154.86.157.1,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,bottom,154.86.157.254,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,bottom,154.86.157.254,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,broadcast,154.86.157.255,ipinfo,SG,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.157.0/24,Enjoyvc HK,broadcast,154.86.157.255,ipgeolocation,SG,Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,network,154.86.158.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,network,154.86.158.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,top,154.86.158.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,top,154.86.158.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,bottom,154.86.158.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,bottom,154.86.158.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,broadcast,154.86.158.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.158.0/24,Enjoyvc HK,broadcast,154.86.158.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,network,154.86.159.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,network,154.86.159.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,top,154.86.159.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,top,154.86.159.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,bottom,154.86.159.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,bottom,154.86.159.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,broadcast,154.86.159.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,154.86.159.0/24,Enjoyvc HK,broadcast,154.86.159.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,network,154.210.4.0,ipinfo,HK,AS35916 MULTACOM CORPORATION
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,network,154.210.4.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,top,154.210.4.1,ipinfo,HK,AS35916 MULTACOM CORPORATION
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,top,154.210.4.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,bottom,154.210.7.254,ipinfo,HK,AS35916 MULTACOM CORPORATION
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,bottom,154.210.7.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,broadcast,154.210.7.255,ipinfo,HK,AS35916 MULTACOM CORPORATION
+AS136897,154.210.4.0/22,Enjoyvc Cloud Group Limited,broadcast,154.210.7.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,network,175.29.120.0,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,network,175.29.120.0,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,top,175.29.120.1,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,top,175.29.120.1,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,bottom,175.29.120.254,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,bottom,175.29.120.254,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,broadcast,175.29.120.255,ipinfo,JP,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.120.0/24,Enjoyvc,broadcast,175.29.120.255,ipgeolocation,JP,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,network,175.29.121.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,network,175.29.121.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,top,175.29.121.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,top,175.29.121.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,bottom,175.29.121.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,bottom,175.29.121.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,broadcast,175.29.121.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.121.0/24,Enjoyvc,broadcast,175.29.121.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,network,175.29.122.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,network,175.29.122.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,top,175.29.122.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,top,175.29.122.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,bottom,175.29.122.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,bottom,175.29.122.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,broadcast,175.29.122.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.122.0/24,Enjoyvc,broadcast,175.29.122.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,network,175.29.123.0,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,network,175.29.123.0,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,top,175.29.123.1,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,top,175.29.123.1,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,bottom,175.29.123.254,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,bottom,175.29.123.254,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,broadcast,175.29.123.255,ipinfo,PL,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,175.29.123.0/24,Enjoyvc,broadcast,175.29.123.255,ipgeolocation,PL,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,network,183.90.188.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,network,183.90.188.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,top,183.90.188.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,top,183.90.188.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,bottom,183.90.191.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,bottom,183.90.191.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,broadcast,183.90.191.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/22,EnjoyVC-HK,broadcast,183.90.191.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,network,183.90.188.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,network,183.90.188.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,top,183.90.188.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,top,183.90.188.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,bottom,183.90.188.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,bottom,183.90.188.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,broadcast,183.90.188.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.188.0/24,EnjoyVC-HK,broadcast,183.90.188.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,network,183.90.189.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,network,183.90.189.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,top,183.90.189.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,top,183.90.189.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,bottom,183.90.189.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,bottom,183.90.189.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,broadcast,183.90.189.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.189.0/24,EnjoyVC-HK,broadcast,183.90.189.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,EnjoyVC-HK,network,183.90.190.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,EnjoyVC-HK,network,183.90.190.0,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.190.0/24,EnjoyVC-HK,top,183.90.190.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,EnjoyVC-HK,top,183.90.190.1,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.190.0/24,EnjoyVC-HK,bottom,183.90.190.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,EnjoyVC-HK,bottom,183.90.190.254,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.190.0/24,EnjoyVC-HK,broadcast,183.90.190.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.190.0/24,EnjoyVC-HK,broadcast,183.90.190.255,ipgeolocation,HK,Xdeer Limited
+AS136897,183.90.191.0/24,EnjoyVC-HK,network,183.90.191.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,network,183.90.191.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,top,183.90.191.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,top,183.90.191.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,bottom,183.90.191.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,bottom,183.90.191.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,broadcast,183.90.191.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,183.90.191.0/24,EnjoyVC-HK,broadcast,183.90.191.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,network,185.232.95.0,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,network,185.232.95.0,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,top,185.232.95.1,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,top,185.232.95.1,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,bottom,185.232.95.254,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,bottom,185.232.95.254,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,broadcast,185.232.95.255,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,185.232.95.0/24,EnjoyVC-ANYUN,broadcast,185.232.95.255,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,network,192.249.95.0,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,network,192.249.95.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,top,192.249.95.1,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,top,192.249.95.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,bottom,192.249.95.254,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,bottom,192.249.95.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,broadcast,192.249.95.255,ipinfo,HK,AS134548 DXTL Tseung Kwan O Service
+AS136897,192.249.95.0/24,EnjoyVC_KR_Huangdu,broadcast,192.249.95.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,194.58.222.0/24,Enjoyvc-RU,network,194.58.222.0,ipinfo,CZ,
+AS136897,194.58.222.0/24,Enjoyvc-RU,network,194.58.222.0,ipgeolocation,CZ,RIPE Network Coordination Centre
+AS136897,194.58.222.0/24,Enjoyvc-RU,top,194.58.222.1,ipinfo,CZ,
+AS136897,194.58.222.0/24,Enjoyvc-RU,top,194.58.222.1,ipgeolocation,CZ,RIPE Network Coordination Centre
+AS136897,194.58.222.0/24,Enjoyvc-RU,bottom,194.58.222.254,ipinfo,CZ,
+AS136897,194.58.222.0/24,Enjoyvc-RU,bottom,194.58.222.254,ipgeolocation,CZ,RIPE Network Coordination Centre
+AS136897,194.58.222.0/24,Enjoyvc-RU,broadcast,194.58.222.255,ipinfo,CZ,
+AS136897,194.58.222.0/24,Enjoyvc-RU,broadcast,194.58.222.255,ipgeolocation,CZ,RIPE Network Coordination Centre
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),network,202.94.246.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),network,202.94.246.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),top,202.94.246.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),top,202.94.246.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),bottom,202.94.246.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),bottom,202.94.246.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),broadcast,202.94.246.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,UIH Route Object for Customer (Enjoyvc),broadcast,202.94.246.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,202.160.72.0,ipinfo,TW,
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,202.160.72.0,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,202.160.72.1,ipinfo,TW,
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,202.160.72.1,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,202.160.79.254,ipinfo,TW,
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,202.160.79.254,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,202.160.79.255,ipinfo,TW,
+AS139076,202.160.72.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,202.160.79.255,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,202.160.88.0,ipinfo,TW,
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,network,202.160.88.0,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,202.160.88.1,ipinfo,TW,
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,top,202.160.88.1,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,202.160.95.254,ipinfo,TW,
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,bottom,202.160.95.254,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,202.160.95.255,ipinfo,TW,
+AS139076,202.160.88.0/21,EnjoyVC_JP_MENTOS COUPLE INC,broadcast,202.160.95.255,ipgeolocation,TW,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,network,202.226.24.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,network,202.226.24.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,top,202.226.24.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,top,202.226.24.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,bottom,202.226.27.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,bottom,202.226.27.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,broadcast,202.226.27.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/22,Enjoyvc-JPNIC,broadcast,202.226.27.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,network,202.226.24.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,network,202.226.24.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,top,202.226.24.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,top,202.226.24.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,bottom,202.226.24.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,bottom,202.226.24.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,broadcast,202.226.24.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.24.0/24,Enjoyvc-JPNIC,broadcast,202.226.24.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,network,202.226.25.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,network,202.226.25.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,top,202.226.25.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,top,202.226.25.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,bottom,202.226.25.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,bottom,202.226.25.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,broadcast,202.226.25.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.25.0/24,Enjoyvc-JPNIC,broadcast,202.226.25.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,network,202.226.26.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,network,202.226.26.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,top,202.226.26.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,top,202.226.26.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,bottom,202.226.26.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,bottom,202.226.26.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,broadcast,202.226.26.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.26.0/24,Enjoyvc-JPNIC,broadcast,202.226.26.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,network,202.226.27.0,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,network,202.226.27.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,top,202.226.27.1,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,top,202.226.27.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,bottom,202.226.27.254,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,bottom,202.226.27.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,broadcast,202.226.27.255,ipinfo,JP,AS131950 EnjoyVC Japan Corporation
+AS131950,202.226.27.0/24,Enjoyvc-JPNIC,broadcast,202.226.27.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS136897,210.87.205.0/24,EnjoyVC_KR,network,210.87.205.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,network,210.87.205.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,top,210.87.205.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,top,210.87.205.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,bottom,210.87.205.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,bottom,210.87.205.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,broadcast,210.87.205.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,210.87.205.0/24,EnjoyVC_KR,broadcast,210.87.205.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS139076,103.146.78.0/24,Fin Cloud Limited,network,103.146.78.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,network,103.146.78.0,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,top,103.146.78.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,top,103.146.78.1,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,bottom,103.146.78.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,bottom,103.146.78.254,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,broadcast,103.146.78.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,103.146.78.0/24,Fin Cloud Limited,broadcast,103.146.78.255,ipgeolocation,JP,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,network,116.204.235.0,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,network,116.204.235.0,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,top,116.204.235.1,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,top,116.204.235.1,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,bottom,116.204.235.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,bottom,116.204.235.254,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,broadcast,116.204.235.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS139076,116.204.235.0/24,SHANGXING TECH LIMITED,broadcast,116.204.235.255,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS136897,202.181.149.0/24,IXTech Limited,network,202.181.149.0,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.149.0/24,IXTech Limited,network,202.181.149.0,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.149.0/24,IXTech Limited,top,202.181.149.1,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.149.0/24,IXTech Limited,top,202.181.149.1,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.149.0/24,IXTech Limited,bottom,202.181.149.254,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.149.0/24,IXTech Limited,bottom,202.181.149.254,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.149.0/24,IXTech Limited,broadcast,202.181.149.255,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.149.0/24,IXTech Limited,broadcast,202.181.149.255,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.155.0/24,IXTech Limited,network,202.181.155.0,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.155.0/24,IXTech Limited,network,202.181.155.0,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.155.0/24,IXTech Limited,top,202.181.155.1,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.155.0/24,IXTech Limited,top,202.181.155.1,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.155.0/24,IXTech Limited,bottom,202.181.155.254,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.155.0/24,IXTech Limited,bottom,202.181.155.254,ipgeolocation,HK,IXTech Limited
+AS136897,202.181.155.0/24,IXTech Limited,broadcast,202.181.155.255,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,202.181.155.0/24,IXTech Limited,broadcast,202.181.155.255,ipgeolocation,HK,IXTech Limited
+AS136897,117.18.109.0/24,IXTech Limited,network,117.18.109.0,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,117.18.109.0/24,IXTech Limited,network,117.18.109.0,ipgeolocation,HK,IXTech Limited
+AS136897,117.18.109.0/24,IXTech Limited,top,117.18.109.1,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,117.18.109.0/24,IXTech Limited,top,117.18.109.1,ipgeolocation,HK,IXTech Limited
+AS136897,117.18.109.0/24,IXTech Limited,bottom,117.18.109.254,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,117.18.109.0/24,IXTech Limited,bottom,117.18.109.254,ipgeolocation,HK,IXTech Limited
+AS136897,117.18.109.0/24,IXTech Limited,broadcast,117.18.109.255,ipinfo,HK,AS7540 HongKong Commercial Internet Exchange
+AS136897,117.18.109.0/24,IXTech Limited,broadcast,117.18.109.255,ipgeolocation,HK,IXTech Limited
+AS136897,103.127.249.0/24,For.KR01_LQ,network,103.127.249.0,ipinfo,HK,AS13444 TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,network,103.127.249.0,ipgeolocation,KR,TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,top,103.127.249.1,ipinfo,HK,AS13444 TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,top,103.127.249.1,ipgeolocation,KR,TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,bottom,103.127.249.254,ipinfo,HK,AS13444 TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,bottom,103.127.249.254,ipgeolocation,HK,TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,broadcast,103.127.249.255,ipinfo,HK,AS13444 TRS
+AS136897,103.127.249.0/24,For.KR01_LQ,broadcast,103.127.249.255,ipgeolocation,HK,TRS
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",network,103.59.49.0,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",network,103.59.49.0,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",top,103.59.49.1,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",top,103.59.49.1,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",bottom,103.59.49.254,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",bottom,103.59.49.254,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",broadcast,103.59.49.255,ipinfo,TW,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.49.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",broadcast,103.59.49.255,ipgeolocation,TW,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",network,103.59.51.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",network,103.59.51.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",top,103.59.51.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",top,103.59.51.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",bottom,103.59.51.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",bottom,103.59.51.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",broadcast,103.59.51.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.59.51.0/24,"NEXT LINK TECHNOLOGY DEVELOPMENT (HK) CO.,LIMITED",broadcast,103.59.51.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,network,49.229.92.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,network,49.229.92.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,top,49.229.92.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,top,49.229.92.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,bottom,49.229.92.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,bottom,49.229.92.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,broadcast,49.229.92.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,ADVANCED WIRELESS NETWORK COMPANY LIMITED,broadcast,49.229.92.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,network,103.159.190.0,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,network,103.159.190.0,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,top,103.159.190.1,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,top,103.159.190.1,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,bottom,103.159.191.254,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,bottom,103.159.191.254,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,broadcast,103.159.191.255,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/23,CENTERLINK GLOBAL TELECOM LIMITED,broadcast,103.159.191.255,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,network,103.159.190.0,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,network,103.159.190.0,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,top,103.159.190.1,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,top,103.159.190.1,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,bottom,103.159.190.254,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,bottom,103.159.190.254,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,broadcast,103.159.190.255,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.190.0/24,CENTERLINK GLOBAL TELECOM LIMITED,broadcast,103.159.190.255,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,network,103.159.191.0,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,network,103.159.191.0,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,top,103.159.191.1,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,top,103.159.191.1,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,bottom,103.159.191.254,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,bottom,103.159.191.254,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,broadcast,103.159.191.255,ipinfo,HK,AS141475 CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,103.159.191.0/24,CENTERLINK GLOBAL TELECOM LIMITED,broadcast,103.159.191.255,ipgeolocation,HK,CENTERLINK GLOBAL TELECOM LIMITED
+AS136897,122.10.103.0/24,HK,network,122.10.103.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,network,122.10.103.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,top,122.10.103.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,top,122.10.103.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,bottom,122.10.103.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,bottom,122.10.103.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,broadcast,122.10.103.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.103.0/24,HK,broadcast,122.10.103.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,network,122.10.125.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,network,122.10.125.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,top,122.10.125.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,top,122.10.125.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,bottom,122.10.125.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,bottom,122.10.125.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,broadcast,122.10.125.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.125.0/24,HK,broadcast,122.10.125.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,network,122.10.126.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,network,122.10.126.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,top,122.10.126.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,top,122.10.126.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,bottom,122.10.126.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,bottom,122.10.126.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,broadcast,122.10.126.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.126.0/24,HK,broadcast,122.10.126.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,network,122.10.127.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,network,122.10.127.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,top,122.10.127.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,top,122.10.127.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,bottom,122.10.127.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,bottom,122.10.127.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,broadcast,122.10.127.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,122.10.127.0/24,hk,broadcast,122.10.127.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,network,103.175.196.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,network,103.175.196.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,top,103.175.196.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,top,103.175.196.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,bottom,103.175.197.254,ipinfo,HK,"AS131495 Beijing nine cloud infinite network technology co., LTD"
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,bottom,103.175.197.254,ipgeolocation,HK,"Beijing nine cloud infinite network technology co., LTD"
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,broadcast,103.175.197.255,ipinfo,HK,"AS131495 Beijing nine cloud infinite network technology co., LTD"
+AS136897,103.175.196.0/23,HK JIUYUN INFINITE TRADE LIMITED,broadcast,103.175.197.255,ipgeolocation,HK,"Beijing nine cloud infinite network technology co., LTD"
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,network,103.175.196.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,network,103.175.196.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,top,103.175.196.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,top,103.175.196.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,bottom,103.175.196.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,bottom,103.175.196.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,broadcast,103.175.196.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.175.196.0/24,HK JIUYUN INFINITE TRADE LIMITED,broadcast,103.175.196.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,network,103.97.32.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,network,103.97.32.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,top,103.97.32.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,top,103.97.32.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,bottom,103.97.33.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,bottom,103.97.33.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,broadcast,103.97.33.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/23,Shanghai Zhi Ping Technology Limited Company,broadcast,103.97.33.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,network,103.97.32.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,network,103.97.32.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,top,103.97.32.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,top,103.97.32.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,bottom,103.97.32.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,bottom,103.97.32.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,broadcast,103.97.32.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.32.0/24,Shanghai Zhi Ping Technology Limited Company,broadcast,103.97.32.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,network,103.97.33.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,network,103.97.33.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,top,103.97.33.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,top,103.97.33.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,bottom,103.97.33.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,bottom,103.97.33.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,broadcast,103.97.33.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.97.33.0/24,Shanghai Zhi Ping Technology Limited Company,broadcast,103.97.33.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,202.181.136.0/24,IXTech Limited,network,202.181.136.0,ipinfo,HK,
+AS136897,202.181.136.0/24,IXTech Limited,network,202.181.136.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,202.181.136.0/24,IXTech Limited,top,202.181.136.1,ipinfo,HK,
+AS136897,202.181.136.0/24,IXTech Limited,top,202.181.136.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,202.181.136.0/24,IXTech Limited,bottom,202.181.136.254,ipinfo,HK,
+AS136897,202.181.136.0/24,IXTech Limited,bottom,202.181.136.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,202.181.136.0/24,IXTech Limited,broadcast,202.181.136.255,ipinfo,HK,
+AS136897,202.181.136.0/24,IXTech Limited,broadcast,202.181.136.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,network,116.204.232.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,network,116.204.232.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,top,116.204.232.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,top,116.204.232.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,bottom,116.204.232.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,bottom,116.204.232.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,broadcast,116.204.232.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/24,SHANGXING TECH LIMITED,broadcast,116.204.232.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,network,116.204.233.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,network,116.204.233.0,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,top,116.204.233.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,top,116.204.233.1,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,bottom,116.204.233.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,bottom,116.204.233.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,broadcast,116.204.233.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.233.0/24,SHANGXING TECH LIMITED,broadcast,116.204.233.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,network,116.204.234.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,network,116.204.234.0,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,top,116.204.234.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,top,116.204.234.1,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,bottom,116.204.234.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,bottom,116.204.234.254,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,broadcast,116.204.234.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.234.0/24,SHANGXING TECH LIMITED,broadcast,116.204.234.255,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",network,202.94.246.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",network,202.94.246.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",top,202.94.246.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",top,202.94.246.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",bottom,202.94.246.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",bottom,202.94.246.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",broadcast,202.94.246.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,202.94.246.0/24,"United Information Highway Co.,Ltd.",broadcast,202.94.246.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,103.39.110.0/24,Cloudie Limited,network,103.39.110.0,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,network,103.39.110.0,ipgeolocation,HK,Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,top,103.39.110.1,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,top,103.39.110.1,ipgeolocation,HK,Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,bottom,103.39.110.254,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,bottom,103.39.110.254,ipgeolocation,HK,Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,broadcast,103.39.110.255,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,103.39.110.0/24,Cloudie Limited,broadcast,103.39.110.255,ipgeolocation,HK,Zenlayer Inc
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,network,58.137.30.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,network,58.137.30.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,top,58.137.30.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,top,58.137.30.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,bottom,58.137.30.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,bottom,58.137.30.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,broadcast,58.137.30.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,58.137.30.0/24,CHINA TELECOM GLOBAL,broadcast,58.137.30.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,network,31.24.86.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,network,31.24.86.0,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,top,31.24.86.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,top,31.24.86.1,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,bottom,31.24.86.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,bottom,31.24.86.254,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,broadcast,31.24.86.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,31.24.86.0/24,Customer Route,broadcast,31.24.86.255,ipgeolocation,HK,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,network,49.229.92.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,network,49.229.92.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,top,49.229.92.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,top,49.229.92.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,bottom,49.229.92.254,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,bottom,49.229.92.254,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,broadcast,49.229.92.255,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,49.229.92.0/24,AWN route object for China Telecom,broadcast,49.229.92.255,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",network,66.160.191.0,ipinfo,CN,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",network,66.160.191.0,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",top,66.160.191.1,ipinfo,CN,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",top,66.160.191.1,ipgeolocation,CN,Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",bottom,66.160.191.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",bottom,66.160.191.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",broadcast,66.160.191.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,66.160.191.0/24,"from HE ,use in sea",broadcast,66.160.191.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,network,93.127.184.0,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,network,93.127.184.0,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,top,93.127.184.1,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,top,93.127.184.1,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,bottom,93.127.184.254,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,bottom,93.127.184.254,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,broadcast,93.127.184.255,ipinfo,DE,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,93.127.184.0/24,autogen,broadcast,93.127.184.255,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,network,103.135.112.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,network,103.135.112.0,ipgeolocation,KH,Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,top,103.135.112.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,top,103.135.112.1,ipgeolocation,KH,Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,bottom,103.135.115.254,ipinfo,HK,
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,bottom,103.135.115.254,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,broadcast,103.135.115.255,ipinfo,HK,
+AS136897,103.135.112.0/22,huangdu-KR_selfroute,broadcast,103.135.115.255,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,network,103.135.112.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,network,103.135.112.0,ipgeolocation,KH,Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,top,103.135.112.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,top,103.135.112.1,ipgeolocation,KH,Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,bottom,103.135.112.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,bottom,103.135.112.254,ipgeolocation,KH,Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,broadcast,103.135.112.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,103.135.112.0/24,huangdu-KR_selfroute,broadcast,103.135.112.255,ipgeolocation,KH,Enjoyvc Cloud Group Limited.
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,network,103.135.113.0,ipinfo,HK,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,network,103.135.113.0,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,top,103.135.113.1,ipinfo,HK,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,top,103.135.113.1,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,bottom,103.135.113.254,ipinfo,HK,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,bottom,103.135.113.254,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,broadcast,103.135.113.255,ipinfo,HK,"AS134196 ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.113.0/24,huangdu-KR_selfroute,broadcast,103.135.113.255,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,network,103.135.114.0,ipinfo,HK,
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,network,103.135.114.0,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,top,103.135.114.1,ipinfo,HK,
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,top,103.135.114.1,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,bottom,103.135.114.254,ipinfo,HK,
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,bottom,103.135.114.254,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,broadcast,103.135.114.255,ipinfo,HK,
+AS136897,103.135.114.0/24,huangdu-KR_selfroute,broadcast,103.135.114.255,ipgeolocation,HK,"ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED"
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,network,103.198.240.0,ipinfo,CN,
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,network,103.198.240.0,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,top,103.198.240.1,ipinfo,CN,
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,top,103.198.240.1,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,bottom,103.198.240.254,ipinfo,CN,
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,bottom,103.198.240.254,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,broadcast,103.198.240.255,ipinfo,CN,
+AS136897,103.198.240.0/24,Register for Customer by Jastel Network,broadcast,103.198.240.255,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,network,103.198.241.0,ipinfo,CN,
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,network,103.198.241.0,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,top,103.198.241.1,ipinfo,CN,
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,top,103.198.241.1,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,bottom,103.198.241.254,ipinfo,CN,
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,bottom,103.198.241.254,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,broadcast,103.198.241.255,ipinfo,CN,
+AS136897,103.198.241.0/24,Register for Customer by Jastel Network,broadcast,103.198.241.255,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,network,103.198.242.0,ipinfo,CN,
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,network,103.198.242.0,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,top,103.198.242.1,ipinfo,CN,
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,top,103.198.242.1,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,bottom,103.198.242.254,ipinfo,CN,
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,bottom,103.198.242.254,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,broadcast,103.198.242.255,ipinfo,CN,
+AS136897,103.198.242.0/24,Register for Customer by Jastel Network,broadcast,103.198.242.255,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,network,103.198.243.0,ipinfo,CN,
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,network,103.198.243.0,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,top,103.198.243.1,ipinfo,CN,
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,top,103.198.243.1,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,bottom,103.198.243.254,ipinfo,CN,
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,bottom,103.198.243.254,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,broadcast,103.198.243.255,ipinfo,CN,
+AS136897,103.198.243.0/24,Register for Customer by Jastel Network,broadcast,103.198.243.255,ipgeolocation,CN,Shanghai Kuanhui Tech. Co.
+AS136897,104.129.249.0/24,autogen,network,104.129.249.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,network,104.129.249.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,top,104.129.249.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,top,104.129.249.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,bottom,104.129.249.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,bottom,104.129.249.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,broadcast,104.129.249.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,104.129.249.0/24,autogen,broadcast,104.129.249.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,network,112.196.223.0,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,network,112.196.223.0,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,top,112.196.223.1,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,top,112.196.223.1,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,bottom,112.196.223.254,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,bottom,112.196.223.254,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,broadcast,112.196.223.255,ipinfo,KR,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,112.196.223.0/24,,broadcast,112.196.223.255,ipgeolocation,KR,Enjoyvc Cloud Group Limited.
+AS136897,113.31.32.0/21,,network,113.31.32.0,ipinfo,CN,
+AS136897,113.31.32.0/21,,network,113.31.32.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.32.0/21,,top,113.31.32.1,ipinfo,CN,
+AS136897,113.31.32.0/21,,top,113.31.32.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.32.0/21,,bottom,113.31.39.254,ipinfo,CN,
+AS136897,113.31.32.0/21,,bottom,113.31.39.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.32.0/21,,broadcast,113.31.39.255,ipinfo,CN,
+AS136897,113.31.32.0/21,,broadcast,113.31.39.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.40.0/21,,network,113.31.40.0,ipinfo,CN,
+AS136897,113.31.40.0/21,,network,113.31.40.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.40.0/21,,top,113.31.40.1,ipinfo,CN,
+AS136897,113.31.40.0/21,,top,113.31.40.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.40.0/21,,bottom,113.31.47.254,ipinfo,CN,
+AS136897,113.31.40.0/21,,bottom,113.31.47.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.40.0/21,,broadcast,113.31.47.255,ipinfo,CN,
+AS136897,113.31.40.0/21,,broadcast,113.31.47.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.48.0/21,,network,113.31.48.0,ipinfo,CN,
+AS136897,113.31.48.0/21,,network,113.31.48.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.48.0/21,,top,113.31.48.1,ipinfo,CN,
+AS136897,113.31.48.0/21,,top,113.31.48.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.48.0/21,,bottom,113.31.55.254,ipinfo,CN,
+AS136897,113.31.48.0/21,,bottom,113.31.55.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.48.0/21,,broadcast,113.31.55.255,ipinfo,CN,
+AS136897,113.31.48.0/21,,broadcast,113.31.55.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.56.0/21,,network,113.31.56.0,ipinfo,CN,
+AS136897,113.31.56.0/21,,network,113.31.56.0,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.56.0/21,,top,113.31.56.1,ipinfo,CN,
+AS136897,113.31.56.0/21,,top,113.31.56.1,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.56.0/21,,bottom,113.31.63.254,ipinfo,CN,
+AS136897,113.31.56.0/21,,bottom,113.31.63.254,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,113.31.56.0/21,,broadcast,113.31.63.255,ipinfo,CN,
+AS136897,113.31.56.0/21,,broadcast,113.31.63.255,ipgeolocation,CN,Beijing Volcano Engine Technology Co.
+AS136897,116.204.232.0/22,fenghuo-HK,network,116.204.232.0,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/22,fenghuo-HK,network,116.204.232.0,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/22,fenghuo-HK,top,116.204.232.1,ipinfo,TH,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/22,fenghuo-HK,top,116.204.232.1,ipgeolocation,TH,Enjoyvc Cloud Group Limited.
+AS136897,116.204.232.0/22,fenghuo-HK,bottom,116.204.235.254,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS136897,116.204.232.0/22,fenghuo-HK,bottom,116.204.235.254,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS136897,116.204.232.0/22,fenghuo-HK,broadcast,116.204.235.255,ipinfo,JP,AS139076 EnjoyVC Japan Corporation
+AS136897,116.204.232.0/22,fenghuo-HK,broadcast,116.204.235.255,ipgeolocation,CN,EnjoyVC Japan Corporation
+AS136897,122.10.124.0/24,CMI  (Customer Route),network,122.10.124.0,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),network,122.10.124.0,ipgeolocation,HK,Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),top,122.10.124.1,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),top,122.10.124.1,ipgeolocation,HK,Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),bottom,122.10.124.254,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),bottom,122.10.124.254,ipgeolocation,HK,Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),broadcast,122.10.124.255,ipinfo,HK,AS21859 Zenlayer Inc
+AS136897,122.10.124.0/24,CMI  (Customer Route),broadcast,122.10.124.255,ipgeolocation,HK,Zenlayer Inc
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,network,144.48.11.0,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,network,144.48.11.0,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,top,144.48.11.1,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,top,144.48.11.1,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,bottom,144.48.11.254,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,bottom,144.48.11.254,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,broadcast,144.48.11.255,ipinfo,US,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,144.48.11.0/24,Enjoy-huangdu_LA,broadcast,144.48.11.255,ipgeolocation,US,Enjoyvc Cloud Group Limited.
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,network,149.127.220.0,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,network,149.127.220.0,ipgeolocation,US,Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,top,149.127.220.1,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,top,149.127.220.1,ipgeolocation,US,Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,bottom,149.127.220.254,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,bottom,149.127.220.254,ipgeolocation,US,Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,broadcast,149.127.220.255,ipinfo,US,AS174 Cogent Communications
+AS136897,149.127.220.0/24,Huangdu_LA_selfroute,broadcast,149.127.220.255,ipgeolocation,US,Cogent Communications
+AS137263,210.79.60.0/24,---------------------------------------,network,210.79.60.0,ipinfo,TW,AS137263 NETEASE HONG KONG LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,network,210.79.60.0,ipgeolocation,TW,NETEASE (HONG KONG) LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,top,210.79.60.1,ipinfo,TW,AS137263 NETEASE HONG KONG LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,top,210.79.60.1,ipgeolocation,TW,NETEASE (HONG KONG) LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,bottom,210.79.60.254,ipinfo,TW,AS137263 NETEASE HONG KONG LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,bottom,210.79.60.254,ipgeolocation,TW,NETEASE (HONG KONG) LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,broadcast,210.79.60.255,ipinfo,TW,AS137263 NETEASE HONG KONG LIMITED
+AS137263,210.79.60.0/24,---------------------------------------,broadcast,210.79.60.255,ipgeolocation,TW,NETEASE (HONG KONG) LIMITED
+AS136897,213.217.9.0/24,Customer Route,network,213.217.9.0,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,network,213.217.9.0,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,top,213.217.9.1,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,top,213.217.9.1,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,bottom,213.217.9.254,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,bottom,213.217.9.254,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,broadcast,213.217.9.255,ipinfo,HK,AS136897 Enjoyvc Cloud Group Limited.
+AS136897,213.217.9.0/24,Customer Route,broadcast,213.217.9.255,ipgeolocation,DE,Enjoyvc Cloud Group Limited.
